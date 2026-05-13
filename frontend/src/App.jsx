@@ -5,7 +5,7 @@ import FileUpload from './components/FileUpload';
 import ScoreGauge from './components/ScoreGauge';
 import KeywordList from './components/KeywordList';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://resume-matcher-backend-6co0.onrender.com';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://smart-ai-resume-matcher-backend.onrender.com';
 
 function App() {
   const [file, setFile] = useState(null);
