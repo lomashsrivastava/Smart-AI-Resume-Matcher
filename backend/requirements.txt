@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pdfminer.six
+scikit-learn
+spacy
+numpy
+motor
+python-dotenv
+gunicorn
